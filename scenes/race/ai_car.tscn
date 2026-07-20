@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://oq7yjko7bw0q"]
+
+[ext_resource type="Script" uid="uid://kv4hv1l265yt" path="res://scripts/ai/ai_car.gd" id="1_hamik"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jekn0"]
+
+[node name="AiCar" type="CharacterBody2D" unique_id=1500160642]
+script = ExtResource("1_hamik")
+difficulty = "Hard"
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=449915441]
+position = Vector2(300, 500)
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1025658103]
+offset_left = -20.0
+offset_top = -35.0
+color = Color(0.118288815, 1.0039216, 0.9999855, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2123441037]
+visible = false
+position = Vector2(-10, -17)
+shape = SubResource("CapsuleShape2D_jekn0")

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bw6wpw3sv0wap"]
+
+[ext_resource type="Script" uid="uid://c8wcj5d6twylq" path="res://scripts/ui/engineering_test_lab.gd" id="1_6ycwk"]
+
+[node name="EngineeringTestLab" type="Control" unique_id=72575316]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_6ycwk")

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bd06mhngko8cm"]
+
+[ext_resource type="Script" uid="uid://4dkfc5tgglrh" path="res://scripts/wind_tunnel_controller.gd" id="1_kktch"]
+[ext_resource type="Script" uid="uid://d31b64xpaglvo" path="res://scripts/car/car_builder.gd" id="2_4e4pc"]
+
+[node name="WindTunnelScene" type="Node3D" unique_id=1373676843]
+script = ExtResource("1_kktch")
+
+[node name="Car" type="Node3D" parent="." unique_id=1737406146]
+script = ExtResource("2_4e4pc")
+
+[node name="GeneratedCar" type="Node3D" parent="Car" unique_id=1886488236]

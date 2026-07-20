@@ -1,0 +1,670 @@
+[gd_scene format=3 uid="uid://dgxpafnuecr0o"]
+
+[ext_resource type="Script" uid="uid://brx68sut4n1cj" path="res://scripts/garage_controller.gd" id="1_m42nn"]
+[ext_resource type="Script" uid="uid://cj6aelsnc4j8" path="res://scripts/ui/garage_camera.gd" id="2_nqie3"]
+[ext_resource type="Script" uid="uid://bj41jqhm7nou5" path="res://scripts/ui/aero_panel.gd" id="3_afvil"]
+[ext_resource type="Script" uid="uid://d31b64xpaglvo" path="res://scripts/car/car_builder.gd" id="3_m42nn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iumta"]
+bg_color = Color(0.08, 0.08, 0.08, 0.82)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gd607"]
+bg_color = Color(0.08, 0.08, 0.08, 0.82)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.8, 0.8, 0.8, 0.8)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bht8a"]
+bg_color = Color(0.08, 0.08, 0.08, 0.82)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="BoxMesh" id="BoxMesh_nqie3"]
+size = Vector3(1.7578338, 0.08, 2.125985)
+
+[sub_resource type="BoxMesh" id="BoxMesh_m42nn"]
+size = Vector3(0.8901367, 0.7723144, 1.2326416)
+
+[sub_resource type="BoxMesh" id="BoxMesh_afvil"]
+size = Vector3(0.45, 0.35, 2.1117187)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bt0jo"]
+size = Vector3(0.45, 0.35, 2.120996)
+
+[sub_resource type="BoxMesh" id="BoxMesh_i8xf0"]
+size = Vector3(0.65, 0.22, 0.65)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qdoq1"]
+size = Vector3(0.48, 0.19, 0.55)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mw7dc"]
+size = Vector3(0.28, 0.15, 0.4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jl3n2"]
+size = Vector3(0.75, 0.08, 0.7642578)
+
+[sub_resource type="BoxMesh" id="BoxMesh_60yu0"]
+size = Vector3(0.1, 0.24, 0.77177733)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hck33"]
+size = Vector3(0.1, 0.24, 0.77617186)
+
+[sub_resource type="BoxMesh" id="BoxMesh_bi5iw"]
+size = Vector3(0.65, 0.33674806, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_osxb0"]
+size = Vector3(0.38, 0.1, 0.38)
+
+[sub_resource type="BoxMesh" id="BoxMesh_skymx"]
+size = Vector3(0.38, 0.36, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_b3bl7"]
+size = Vector3(0.38143066, 0.25, 0.12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_2qmwq"]
+size = Vector3(0.06, 0.64568484, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_r00ah"]
+size = Vector3(0.05, 0.05, 0.95)
+
+[sub_resource type="BoxMesh" id="BoxMesh_smoj1"]
+size = Vector3(0.05, 0.05, 0.95)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6qshk"]
+size = Vector3(0.28, 0.22, 0.28)
+
+[sub_resource type="BoxMesh" id="BoxMesh_i28ct"]
+size = Vector3(0.18, 0.18, 0.18)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_h31my"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.28
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_roy7d"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.28
+
+[sub_resource type="BoxMesh" id="BoxMesh_lpsa5"]
+size = Vector3(0.75, 0.04, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_22je4"]
+size = Vector3(0.75, 0.04, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nkvdy"]
+size = Vector3(0.75, 0.04, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xq2ga"]
+size = Vector3(0.75, 0.04, 0.05)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_tochi"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.28
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_10c88"]
+top_radius = 0.36
+bottom_radius = 0.36
+height = 0.28
+
+[sub_resource type="BoxMesh" id="BoxMesh_xihve"]
+size = Vector3(0.75, 0.28269044, 0.55)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cwgk5"]
+size = Vector3(0.78, 0.18, 0.58)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cbr68"]
+size = Vector3(0.72, 0.12, 0.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ij45a"]
+size = Vector3(0.65, 0.18, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7y08y"]
+size = Vector3(0.45, 0.45, 0.18)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_a3cv7"]
+top_radius = 0.17
+bottom_radius = 0.17
+height = 0.05
+
+[sub_resource type="BoxMesh" id="BoxMesh_jhe7o"]
+size = Vector3(1.95, 0.06, 0.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_p5jdl"]
+size = Vector3(1.65, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_7tcry"]
+size = Vector3(0.08, 0.38, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_biusa"]
+size = Vector3(0.08, 0.38, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_btpn1"]
+size = Vector3(0.05, 0.22, 0.35)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3io8j"]
+size = Vector3(0.05, 0.22, 0.35)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gk7rx"]
+size = Vector3(1.85, 0.07, 0.32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_gsxel"]
+size = Vector3(1.7584717, 0.055, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_aibe6"]
+size = Vector3(0.08, 0.38, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sfjke"]
+size = Vector3(0.08, 0.38, 0.42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_nw6sl"]
+size = Vector3(0.06, 0.65, 0.06)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6wsac"]
+size = Vector3(0.06, 0.65, 0.06)
+
+[node name="Garage" type="Node3D" unique_id=1310187975]
+script = ExtResource("1_m42nn")
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=177819386]
+script = ExtResource("2_nqie3")
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=1478294302]
+transform = Transform3D(-0.70710677, 0.24184474, -0.664463, 0, 0.9396926, 0.34202012, 0.70710677, 0.24184474, -0.664463, -3.6276855, 2.942505, -4.1452637)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1075271571]
+transform = Transform3D(-0.040727597, 0, -0.9991703, 0, 1, 0, 0.9991703, 0, -0.040727597, 0, -2.593872, 0.12331009)
+
+[node name="DirectionalLight3D2" type="DirectionalLight3D" parent="." unique_id=501993117]
+transform = Transform3D(1, 0, 0, 0, 0.8751007, 0.48394093, 0, -0.48394093, 0.8751007, 0, 2.4215088, 4.224777)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1718274708]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=987297670]
+
+[node name="TopBar" type="PanelContainer" parent="CanvasLayer" unique_id=861073561]
+anchors_preset = -1
+anchor_right = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = 80.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_iumta")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/TopBar" unique_id=651191650]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/TopBar/MarginContainer" unique_id=484724230]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="CanvasLayer/TopBar/MarginContainer/HBoxContainer" unique_id=383838209]
+layout_mode = 2
+text = "AeroRacer Garage
+"
+
+[node name="ResetCameraButton" type="Button" parent="CanvasLayer/TopBar/MarginContainer/HBoxContainer" unique_id=231090676]
+layout_mode = 2
+text = "Reset Camera"
+
+[node name="ExplodeButton" type="Button" parent="CanvasLayer/TopBar/MarginContainer/HBoxContainer" unique_id=392744584]
+layout_mode = 2
+text = "Explode"
+
+[node name="BackButton" type="Button" parent="CanvasLayer/TopBar/MarginContainer/HBoxContainer" unique_id=2035076946]
+layout_mode = 2
+text = "Back
+"
+
+[node name="Spacer" type="Control" parent="CanvasLayer/TopBar/MarginContainer/HBoxContainer" unique_id=1821032494]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LeftPanel" type="PanelContainer" parent="CanvasLayer" unique_id=1288808122]
+anchors_preset = -1
+anchor_bottom = 1.0
+offset_left = 25.0
+offset_top = 95.0
+offset_right = 325.0
+offset_bottom = -25.0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_gd607")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/LeftPanel" unique_id=71029955]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/LeftPanel/MarginContainer" unique_id=1809663675]
+layout_mode = 2
+
+[node name="DetailsTitleLabel" type="Label" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer" unique_id=1971582896]
+layout_mode = 2
+text = "CAR DETAILS
+"
+
+[node name="DetailsLabel" type="Label" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer" unique_id=528073582]
+layout_mode = 2
+text = "Select a system or part to inspect"
+
+[node name="PartsButtonLabel" type="Label" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer" unique_id=532161620]
+visible = false
+layout_mode = 2
+text = "SYSTEMS
+"
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer" unique_id=1893536982]
+custom_minimum_size = Vector2(0, 32)
+layout_mode = 2
+
+[node name="ComponentsButton" type="VBoxContainer" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer" unique_id=1239477300]
+layout_mode = 2
+
+[node name="BodyButton" type="Button" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer/ComponentsButton" unique_id=1767778186]
+layout_mode = 2
+text = "Body"
+
+[node name="TiresButton" type="Button" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer/ComponentsButton" unique_id=1124040003]
+layout_mode = 2
+text = "Tires"
+
+[node name="GearboxButton" type="Button" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer/ComponentsButton" unique_id=1228271567]
+layout_mode = 2
+text = "Gearbox"
+
+[node name="SuspensionButton" type="Button" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer/ComponentsButton" unique_id=1931163418]
+layout_mode = 2
+text = "Suspension"
+
+[node name="AeroButton" type="Button" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer/ComponentsButton" unique_id=2116197961]
+layout_mode = 2
+text = "Aero"
+
+[node name="EngineButton" type="Button" parent="CanvasLayer/LeftPanel/MarginContainer/VBoxContainer/ComponentsButton" unique_id=197087183]
+layout_mode = 2
+text = "Engine
+"
+
+[node name="RightPanel" type="PanelContainer" parent="CanvasLayer" unique_id=1366139590]
+anchors_preset = -1
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_top = 100.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_bht8a")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/RightPanel" unique_id=1276663132]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/RightPanel/MarginContainer" unique_id=1480553669]
+layout_mode = 2
+
+[node name="ActivePanelNameLabel" type="Label" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer" unique_id=1387677346]
+visible = false
+layout_mode = 2
+text = "Aerodynamics
+"
+
+[node name="TuningTitleLabel" type="Label" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer" unique_id=1456896140]
+layout_mode = 2
+text = "TUNING PANEL
+"
+
+[node name="HSeparator" type="HSeparator" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer" unique_id=379863704]
+layout_mode = 2
+
+[node name="AeroPanel" type="VBoxContainer" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer" unique_id=1402881580]
+layout_mode = 2
+script = ExtResource("3_afvil")
+
+[node name="AeroTitleLabel" type="Label" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=195818542]
+layout_mode = 2
+text = "AERODYNAMICS
+"
+
+[node name="RearWingWidthLabel" type="Label" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=1469136235]
+layout_mode = 2
+text = "Rear Wing Width
+"
+
+[node name="RearWingWidthSlider" type="HSlider" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=132368665]
+layout_mode = 2
+min_value = 1.2
+max_value = 2.4
+step = 0.05
+value = 2.2
+
+[node name="RearWingAngleLabel" type="Label" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=265686268]
+layout_mode = 2
+text = "Rear Wing Angle
+"
+
+[node name="RearWingAngleSlider" type="HSlider" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=946535057]
+layout_mode = 2
+max_value = 25.0
+value = 8.0
+
+[node name="RearWingChordLabel" type="Label" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=2145108049]
+layout_mode = 2
+text = "Rear Wing Chord
+"
+
+[node name="RearWingChordSlider" type="HSlider" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=1910246135]
+layout_mode = 2
+min_value = 0.2
+max_value = 0.7
+step = 0.05
+value = 0.2
+
+[node name="AeroStatsLabel" type="Label" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=1888518128]
+layout_mode = 2
+text = "Adjust Aero settings, then run wind tunnel
+"
+
+[node name="WindSpeedLabel" type="Label" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=227055380]
+layout_mode = 2
+text = "Wind Speed"
+
+[node name="WindSpeedSlider" type="HSlider" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=400252329]
+layout_mode = 2
+min_value = 10.0
+max_value = 80.0
+value = 40.0
+
+[node name="WindTunnelResultsLabel" type="Label" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=35178396]
+layout_mode = 2
+text = "No wind tunnel test yet"
+
+[node name="RunWindTunnelButton" type="Button" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/AeroPanel" unique_id=1464565726]
+layout_mode = 2
+text = "Run Wind Tunnel
+"
+
+[node name="TirePanel" type="VBoxContainer" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer" unique_id=1499385110]
+layout_mode = 2
+
+[node name="RearTrackSlider" type="HSlider" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/TirePanel" unique_id=1799680125]
+layout_mode = 2
+min_value = 1.6
+max_value = 2.6
+step = 0.05
+value = 1.6
+
+[node name="FrontTrackSlider" type="HSlider" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer/TirePanel" unique_id=2046483908]
+layout_mode = 2
+min_value = 1.6
+max_value = 2.6
+step = 0.05
+value = 2.1
+
+[node name="SuspensionPanel" type="VBoxContainer" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer" unique_id=1278438129]
+layout_mode = 2
+
+[node name="BodyPanel" type="VBoxContainer" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer" unique_id=1160288297]
+layout_mode = 2
+
+[node name="EnginePanel" type="VBoxContainer" parent="CanvasLayer/RightPanel/MarginContainer/VBoxContainer" unique_id=231719128]
+layout_mode = 2
+
+[node name="HoverHintLabel" type="Label" parent="CanvasLayer" unique_id=44601558]
+anchors_preset = -1
+anchor_left = -500.0
+anchor_top = -50.0
+anchor_right = -500.0
+anchor_bottom = -20.0
+offset_left = -194.0
+offset_top = 365.0
+offset_right = 148.0
+offset_bottom = 388.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Hover over a part to inspect it. Click to focus"
+
+[node name="OldCar_Backup" type="Node3D" parent="." unique_id=394253900]
+visible = false
+
+[node name="Chassis" type="Node3D" parent="OldCar_Backup" unique_id=1021486901]
+
+[node name="Floor" type="MeshInstance3D" parent="OldCar_Backup/Chassis" unique_id=985759606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.021345437, 0.05, 0.3032266)
+mesh = SubResource("BoxMesh_nqie3")
+
+[node name="RearSection" type="MeshInstance3D" parent="OldCar_Backup/Chassis" unique_id=1084230973]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0014261603, 0.4700632, 0.69746536)
+mesh = SubResource("BoxMesh_m42nn")
+
+[node name="Sidepod" type="Node3D" parent="OldCar_Backup/Chassis" unique_id=1686703931]
+
+[node name="RightSidepod" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Sidepod" unique_id=473195341]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 0.25, 0.28445294)
+mesh = SubResource("BoxMesh_afvil")
+
+[node name="LeftSidepod" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Sidepod" unique_id=1254307228]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 0.25, 0.28909162)
+mesh = SubResource("BoxMesh_bt0jo")
+
+[node name="Nose" type="Node3D" parent="OldCar_Backup/Chassis" unique_id=840904663]
+
+[node name="NoseRear" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Nose" unique_id=1228347648]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22, -1.1)
+mesh = SubResource("BoxMesh_i8xf0")
+
+[node name="NoseMid" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Nose" unique_id=823970251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, -1.65)
+mesh = SubResource("BoxMesh_qdoq1")
+
+[node name="NoseTip" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Nose" unique_id=2135391840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, -2.12)
+mesh = SubResource("BoxMesh_mw7dc")
+
+[node name="Cockpit" type="Node3D" parent="OldCar_Backup/Chassis" unique_id=1081366200]
+
+[node name="CockpitFloor" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=2068577577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, -0.40353525)
+mesh = SubResource("BoxMesh_jl3n2")
+
+[node name="LeftCockpitWall" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=678344618]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0.3, -0.38229504)
+mesh = SubResource("BoxMesh_60yu0")
+
+[node name="RightCockpitWall" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=549871274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0.3, -0.3844923)
+mesh = SubResource("BoxMesh_hck33")
+
+[node name="Dashboard" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=1993261091]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.40819824, -0.6283277)
+mesh = SubResource("BoxMesh_bi5iw")
+
+[node name="SeatBase" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=728571122]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.27, -0.24640636)
+mesh = SubResource("BoxMesh_osxb0")
+
+[node name="SeatBack" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=1780357390]
+transform = Transform3D(1, 0, 0, 0, 0.9659258, -0.25881904, 0, 0.25881904, 0.9659258, 0, 0.48, -0.07640637)
+mesh = SubResource("BoxMesh_skymx")
+
+[node name="Headrest" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=1961206879]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0010131747, 0.71481204, -0.023054302)
+mesh = SubResource("BoxMesh_b3bl7")
+
+[node name="HaloFrontPost" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=812928272]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.530561, -0.7464064)
+mesh = SubResource("BoxMesh_2qmwq")
+
+[node name="HaloLeftBar" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=281879821]
+transform = Transform3D(0.95105654, 0, -0.309017, 0, 1, 0, 0.309017, 0, 0.95105654, -0.22, 0.82, -0.27640635)
+mesh = SubResource("BoxMesh_r00ah")
+
+[node name="HaloRightBar" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=1499195696]
+transform = Transform3D(0.95105654, 0, 0.309017, 0, 1, 0, -0.309017, 0, 0.95105654, 0.22, 0.82, -0.27640635)
+mesh = SubResource("BoxMesh_smoj1")
+
+[node name="AirboxFront" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=948196960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0.263)
+mesh = SubResource("BoxMesh_6qshk")
+
+[node name="AirboxBack" type="MeshInstance3D" parent="OldCar_Backup/Chassis/Cockpit" unique_id=1158184072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9388916, 0.37847853)
+mesh = SubResource("BoxMesh_i28ct")
+
+[node name="Gearbox" type="MeshInstance3D" parent="OldCar_Backup" unique_id=1186975622]
+visible = false
+
+[node name="FrontSuspension" type="Node3D" parent="OldCar_Backup" unique_id=948890681]
+
+[node name="FLWheel" type="MeshInstance3D" parent="OldCar_Backup/FrontSuspension" unique_id=1429390660]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -1.0126312, 0.28, -1.4734232)
+mesh = SubResource("CylinderMesh_h31my")
+
+[node name="FRWheel" type="MeshInstance3D" parent="OldCar_Backup/FrontSuspension" unique_id=46635210]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0.94425344, 0.28, -1.5294662)
+mesh = SubResource("CylinderMesh_roy7d")
+
+[node name="FLUpperArm" type="MeshInstance3D" parent="OldCar_Backup/FrontSuspension" unique_id=887476711]
+transform = Transform3D(0.90630776, 0, -0.42261827, 0, 1, 0, 0.42261827, 0, 0.90630776, -0.55, 0.23085204, -1.3)
+mesh = SubResource("BoxMesh_lpsa5")
+
+[node name="FLLowerArm" type="MeshInstance3D" parent="OldCar_Backup/FrontSuspension" unique_id=1634147480]
+transform = Transform3D(0.9063077, 0, 0.42261824, 0, 0.99999994, 0, -0.42261824, 0, 0.9063077, -0.55, 0.23, -1.5979229)
+mesh = SubResource("BoxMesh_22je4")
+
+[node name="FRUpperArm" type="MeshInstance3D" parent="OldCar_Backup/FrontSuspension" unique_id=660244157]
+transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, 0.55, 0.231, -1.3)
+mesh = SubResource("BoxMesh_nkvdy")
+
+[node name="FRLowerArm" type="MeshInstance3D" parent="OldCar_Backup/FrontSuspension" unique_id=1107838165]
+transform = Transform3D(0.90630776, 0, -0.42261827, 0, 1, 0, 0.42261827, 0, 0.90630776, 0.55, 0.23, -1.598)
+mesh = SubResource("BoxMesh_xq2ga")
+
+[node name="RearSuspension" type="Node3D" parent="OldCar_Backup" unique_id=2067718213]
+
+[node name="RLWheel" type="MeshInstance3D" parent="OldCar_Backup/RearSuspension" unique_id=1685955363]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, -1.048, 0.28, 1.3225937)
+mesh = SubResource("CylinderMesh_tochi")
+
+[node name="RRWheel" type="MeshInstance3D" parent="OldCar_Backup/RearSuspension" unique_id=1567859920]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0.994, 0.277, 1.322581)
+mesh = SubResource("CylinderMesh_10c88")
+
+[node name="Engine" type="Node3D" parent="OldCar_Backup" unique_id=59592899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.026733398, 0.4841686, 0.8869629)
+
+[node name="EngineBlock" type="Node3D" parent="OldCar_Backup/Engine" unique_id=1300100748]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="OldCar_Backup/Engine/EngineBlock" unique_id=1899095489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.13365477, -0.19640636)
+mesh = SubResource("BoxMesh_xihve")
+
+[node name="CylinderHead" type="Node3D" parent="OldCar_Backup/Engine" unique_id=2001641748]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="OldCar_Backup/Engine/CylinderHead" unique_id=1464610734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09883726, -0.19640636)
+mesh = SubResource("BoxMesh_cwgk5")
+
+[node name="ValveCover" type="Node3D" parent="OldCar_Backup/Engine" unique_id=1490519495]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="OldCar_Backup/Engine/ValveCover" unique_id=505799237]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2414512, -0.19640636)
+mesh = SubResource("BoxMesh_cbr68")
+
+[node name="OilPan" type="Node3D" parent="OldCar_Backup/Engine" unique_id=1938958209]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="OldCar_Backup/Engine/OilPan" unique_id=953758844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.37, -0.19640636)
+mesh = SubResource("BoxMesh_ij45a")
+
+[node name="BellHousing" type="Node3D" parent="OldCar_Backup/Engine" unique_id=871712726]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="OldCar_Backup/Engine/BellHousing" unique_id=350274470]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.17359364)
+mesh = SubResource("BoxMesh_7y08y")
+
+[node name="Flywheel" type="Node3D" parent="OldCar_Backup/Engine" unique_id=715861156]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="OldCar_Backup/Engine/Flywheel" unique_id=1661588810]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0.30359364)
+mesh = SubResource("CylinderMesh_a3cv7")
+
+[node name="FrontWing" type="Node3D" parent="OldCar_Backup" unique_id=1154165643]
+
+[node name="FrontWingMain" type="MeshInstance3D" parent="OldCar_Backup/FrontWing" unique_id=561358629]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, -2.75)
+mesh = SubResource("BoxMesh_jhe7o")
+
+[node name="FrontWingUpper" type="MeshInstance3D" parent="OldCar_Backup/FrontWing" unique_id=1702273081]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, -2.68)
+mesh = SubResource("BoxMesh_p5jdl")
+
+[node name="FrontWingLeftEndplate" type="MeshInstance3D" parent="OldCar_Backup/FrontWing" unique_id=236106652]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05, 0.22, -2.72)
+mesh = SubResource("BoxMesh_7tcry")
+
+[node name="FrontWingRightEndplate" type="MeshInstance3D" parent="OldCar_Backup/FrontWing" unique_id=2083256482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 0.22, -2.72)
+mesh = SubResource("BoxMesh_biusa")
+
+[node name="FrontWingLeftSupport" type="MeshInstance3D" parent="OldCar_Backup/FrontWing" unique_id=1549065662]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0.18, -2.48)
+mesh = SubResource("BoxMesh_btpn1")
+
+[node name="FrontWingRightSupport" type="MeshInstance3D" parent="OldCar_Backup/FrontWing" unique_id=1975554142]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22, 0.18, -2.48)
+mesh = SubResource("BoxMesh_3io8j")
+
+[node name="RearWing" type="Node3D" parent="OldCar_Backup" unique_id=813426022]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.19300199)
+
+[node name="RearWingMain" type="MeshInstance3D" parent="OldCar_Backup/RearWing" unique_id=1972054088]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 1.65)
+mesh = SubResource("BoxMesh_gk7rx")
+
+[node name="RearWingUpper" type="MeshInstance3D" parent="OldCar_Backup/RearWing" unique_id=266060802]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.054235876, 1.22, 1.8336879)
+mesh = SubResource("BoxMesh_gsxel")
+
+[node name="RearWingLeftEndplate" type="MeshInstance3D" parent="OldCar_Backup/RearWing" unique_id=1969743513]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9624405, 1.1, 1.7217883)
+mesh = SubResource("BoxMesh_aibe6")
+
+[node name="RearWingRightEndplate" type="MeshInstance3D" parent="OldCar_Backup/RearWing" unique_id=419751655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9611559, 1.145459, 1.7166089)
+mesh = SubResource("BoxMesh_sfjke")
+
+[node name="RearWingLeftSupport" type="MeshInstance3D" parent="OldCar_Backup/RearWing" unique_id=1040830135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.41083068, 0.72, 1.5)
+mesh = SubResource("BoxMesh_nw6sl")
+
+[node name="RearWingRightSupport" type="MeshInstance3D" parent="OldCar_Backup/RearWing" unique_id=982869775]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4132263, 0.72, 1.5)
+mesh = SubResource("BoxMesh_6wsac")
+
+[node name="Car" type="Node3D" parent="." unique_id=1795888001]
+script = ExtResource("3_m42nn")
+
+[node name="GeneratedCar" type="Node3D" parent="Car" unique_id=698769413]
+
+[node name="ClickAreas" type="Node3D" parent="Car" unique_id=2118734002]

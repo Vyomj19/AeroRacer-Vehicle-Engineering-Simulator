@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://luh4eiq8o5xm"]
+
+[ext_resource type="Script" uid="uid://35nhbjwmy2ci" path="res://scripts/ui/main_menu.gd" id="1_fsom3"]
+[ext_resource type="Texture2D" uid="uid://d0a1cn3iqibxt" path="res://assets/Background.jpg" id="2_0ebjn"]
+
+[node name="MainMenu" type="Node2D" unique_id=929167728]
+script = ExtResource("1_fsom3")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1649971213]
+
+[node name="Background" type="TextureRect" parent="CanvasLayer" unique_id=653158287]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_0ebjn")
+stretch_mode = 6
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=476209621]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TitleLabel" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=1086306778]
+layout_mode = 2
+theme_override_font_sizes/font_size = 80
+text = "AeroRacer"
+
+[node name="RaceButton" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=177665165]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Start Race"
+
+[node name="GarageButton" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=1704308640]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Go To Garage"
+
+[node name="QuitButton" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=1816129430]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Quit Game"
+
+[node name="ShowRaceHistoryButton" type="Button" parent="CanvasLayer/VBoxContainer" unique_id=627646546]
+layout_mode = 2
+theme_override_font_sizes/font_size = 40
+text = "Show Race History
+"
