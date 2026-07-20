@@ -453,52 +453,6 @@ Braking performance is influenced by:
 
 ---
 
-# Controlled Engineering Validation
-
-The four primary vehicle presets were tested using the same controlled Engineering Test Lab procedures.
-
-The following results use the final vehicle dynamics model with weight transfer and tire load sensitivity enabled.
-
-| Preset | 0–100 km/h | 0–160 km/h | Max Speed | Skidpad | Max Corner Speed | 100–0 km/h | 160–0 km/h |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| Balanced | 4.06 s | 6.98 s | 238.7 km/h | 1.12 g | 79.9 km/h | 37.0 m | 91.9 m |
-| Acceleration | **3.28 s** | Not Reached | 147.9 km/h | 1.30 g | 86.4 km/h | 32.7 m | 81.2 m |
-| Grip | 3.40 s | **6.72 s** | 193.5 km/h | **1.71 g** | **98.8 km/h** | **29.9 m** | **73.8 m** |
-| Velocity | 4.34 s | 8.94 s | **283.3 km/h** | 0.86 g | 70.2 km/h | 43.9 m | 109.1 m |
-
-The results demonstrate the intended engineering tradeoffs.
-
-### Acceleration
-
-The Acceleration preset achieved the fastest 0–100 km/h result:
-
-**3.28 seconds**
-
-Its aggressive drivetrain configuration improves acceleration while significantly limiting maximum speed.
-
-### Grip
-
-The Grip preset achieved the strongest cornering and braking results:
-
-- **1.71 g** maximum lateral acceleration
-- **98.8 km/h** maximum skidpad cornering speed
-- **29.9 m** 100–0 km/h braking distance
-- **73.8 m** 160–0 km/h braking distance
-
-### Velocity
-
-The Velocity preset achieved the highest controlled maximum speed:
-
-**283.3 km/h**
-
-It sacrifices acceleration, braking, and cornering capability for greater high-speed performance.
-
-### Balanced
-
-The Balanced preset remains competitive across all categories without being optimized for a single performance target.
-
----
-
 # AI Benchmark Validation
 
 Controlled tests evaluate individual areas of vehicle performance.
@@ -758,40 +712,23 @@ AeroRacer/
 - Godot Engine 4.x
 
 ## Setup
-
-1. Clone the repository.
-
-```bash
-git clone <repository-url>
 ```
 
-2. Open Godot.
+1. Open Godot.
 
-3. Import the project by selecting:
+2. Import the project by selecting:
 
 ```text
 project.godot
 ```
 
-4. Open the project.
+3. Open the project.
 
-5. Run the main scene.
+4. Run the main scene.
 
 No external dependencies are currently required outside of Godot.
 
 ---
-
-# Current Project Status
-
-The major software and vehicle-physics systems have been implemented and validated through controlled testing and AI benchmark runs.
-
-Core vehicle physics is currently considered feature-complete and is under a major-physics feature freeze.
-
-Current software work is focused on:
-
-- Bug fixes
-- User-interface cleanup
-- Repository and documentation polish
 
 
 # Project Motivation
